@@ -1,0 +1,1 @@
+Pine Cone Max - All rights reserved. This is NOT open source. You may use this model only with the NeroVen Launcher from shadebox.net, for your own personal use. You may not copy, redistribute, re-host, sell, modify, or use it to train or improve other models without written permission from ShadeBox.
